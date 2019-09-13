@@ -105,6 +105,3 @@ The Device Tree must **NOT** be defined in `extlinux.conf` because U-Boot is mod
   * `$ lsusb` on the host system should show `NVidia Corp.`
 * Flash Device Tree Blob
   * TX2: `$ sudo ./flash.sh -k kernel-dtb jetson-tx2 mmcblk0p1`
-
-
-/
