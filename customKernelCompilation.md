@@ -26,7 +26,7 @@ Set the environment variables:
 (e.g. `export CROSS_COMPILE=/opt/gcc4.8.5/install/bin/aarch64-unknown-linux-gnu-`)
 
 Create the kernel config file for the HDMI2CSI module:
-* **TX2**: `make tegra_defconfig`
+* **TX2**: `make tegra18_hdmi2csi_defconfig`
 
 
 A good Wiki for compiling TX1 / TX2 source code (Linux4Tegra) is available at:
