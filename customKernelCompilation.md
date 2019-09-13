@@ -30,14 +30,12 @@ Create the kernel config file for the HDMI2CSI module:
 
 
 A good Wiki for compiling TX1 / TX2 source code (Linux4Tegra) is available at:
-* **TX1**: http://developer.ridgerun.com/wiki/index.php?title=Compiling_Tegra_X1_source_code
 * **TX2**: http://developer.ridgerun.com/wiki/index.php?title=Compiling_Tegra_X2_source_code
 
 In the end the following files need to be built:
 * Kernel Image (`make Image`)
 * Kernel modules (`make modules`) **Note**: The TC358840 driver is new included in the Linux kernel
 * Device Tree Blob (`make dtbs`)
-  * TX1: tegra210-jetson-tx1-p2597-2180-a01-devkit-hdmi2csi.dtb
   * TX2: tegra186-quill-p3310-1000-c03-00-base-hdmi2csi.dtb
 
 ## Replace / Install new Kernel Files
