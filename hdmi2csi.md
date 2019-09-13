@@ -31,8 +31,6 @@ If you are interested in improving the drivers and moving towards more productio
 
 | **Branch** | **L4T Version** | **HDMI-In Ports** | **Resolution** | **Status** | **Audio** |
 | ---------- | --------------- | -------------------------- | ------------------- | -------- | -------------- |
-| **[hdmi2csi/l4t-r28.2.1](https://github.com/InES-HPMM/linux-l4t-4.4/tree/hdmi2csi/l4t-r28.2.1)** | R28.2.1 | A and B | Max. 2160p30 on A, Max. 1080p60 on B. Details: [EDID](https://github.com/InES-HPMM/linux-l4t-4.4/wiki/hdmi2csi#changing-the-edid) | TX1: Untested, TX2: OK | Untested (see [Capturing HDMI Audio](https://github.com/InES-HPMM/linux-l4t-4.4/wiki/captureHdmiAudio) ) |
-| **[hdmi2csi/l4t-r28.1](https://github.com/InES-HPMM/linux-l4t-4.4/tree/hdmi2csi/l4t-r28.1)** | R28.1 | A and B | Max. 2160p30 on A, Max. 1080p60 on B. Details: [EDID](https://github.com/InES-HPMM/linux-l4t-4.4/wiki/hdmi2csi#changing-the-edid) | TX1: OK, TX2: OK | Untested (see [Capturing HDMI Audio](https://github.com/InES-HPMM/linux-l4t-4.4/wiki/captureHdmiAudio) ) |
 | **[hdmi2csi/l4t-r32.2.1](https://github.com/InES-HPMM/linux-l4t-4.9/tree/hdmi2csi/l4t-r32.2.1)** | R32.2.1 | A and B | Max. 2160p30 on A, Max. 1080p60 on B. Details: [EDID](https://github.com/InES-HPMM/linux-l4t-4.9/wiki/hdmi2csi#changing-the-edid) | TX2: OK | Untested (see [Capturing HDMI Audio](https://github.com/InES-HPMM/linux-l4t-4.4/wiki/captureHdmiAudio) ) |
 
 
