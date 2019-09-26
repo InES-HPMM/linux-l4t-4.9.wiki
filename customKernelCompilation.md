@@ -7,13 +7,17 @@ It is necessary to replace the Kernel, Modules and device tree with those from t
 ## Pre-built Kernel Images
 The pre-built Kernel image contains the Linux Kernel (`/boot/...`), the Device Tree (`/...` or `/boot/...`) and the modules (`/lib/modules/...`). Note that flashing the device is still necessary.
 
-For 28.1 branch:
+For 28.1 branch (linux-l4t-4.4 repository):
 * [TX1 Kernel (g878fbe7)](https://github.com/InES-HPMM/linux-l4t-4.4/releases/download/l4t-r28.1/l4t_r28_1_kernel_tx1_g878fbe7.tar.gz)
 * [TX2 Kernel (g878fbe7)](https://github.com/InES-HPMM/linux-l4t-4.4/releases/download/l4t-r28.1/l4t_r28_1_kernel_tx2_g878fbe7.tar.gz)
 
-For 28.2.1 branch:
+For 28.2.1 branch (linux-l4t-4.4 repository):
 * TX1 Kernel: Not available
 * [TX2 Kernel (gf64be34)](https://github.com/InES-HPMM/linux-l4t-4.4/releases/download/l4t-r28.2.1-v2/l4t_r28_2_1_v2_kernel_tx2_gf64be34.tar.gz)
+
+For 32.2.1 branch:
+* TX1 Kernel: Not available
+* [TX2 Kernel (aa97ab8)](https://github.com/InES-HPMM/linux-l4t-4.9/releases/download/hdmi2csi%2Fl4t-r32.2.1/l4t_r32_2_1_kernel_tx2_aa97ab8.tar.gz)
 
 ## Kernel Compilation
 
